@@ -1,0 +1,69 @@
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap");
+@import "tailwindcss";
+
+@theme inline {
+  --color-primaryColorBlue: #016b7e;
+  --color-primaryBlue: #2b7fff;
+  --color-gray: #45556c;
+  --color-secondColorBlack: #2b2b2b;
+  --color-auxiliaryColorOrange: #f5a623;
+  --color-auxiliaryColorGray: #e2e8f0;
+  --color-auxiliaryColorWhite: #ffffff;
+  --color-secondGray: #e2e8f0;
+  --color-header: #e2e8f0;
+  /*   --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono); */
+}
+
+@layer {
+  .cusContaner {
+    @apply w-[80%];
+  }
+  .cusFeatcherBtn {
+    @apply py-2 px-6 flex items-center justify-center;
+  }
+  .btnActive {
+    @apply bg-primaryColorBlue text-auxiliaryColorWhite font-bold rounded-lg;
+  }
+  .btnActiveSing {
+    @apply bg-auxiliaryColorWhite py-2 rounded-sm  items-center text-secondColorBlack font-bold;
+  }
+  .errorMessageStayle {
+    @apply my-2 pr-2 text-[70%] font-bold text-red-500;
+  }
+  .iconSildeBarStyle {
+    @apply hover:cursor-pointer hover:text-[#155DFC] duration-300 text-[#314158];
+  }
+
+  .mainAnimation {
+    @apply hover:cursor-pointer hover:scale-105 duration-300;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-fade-up {
+    opacity: 0;
+    animation: fadeInUp 0.8s ease-out forwards;
+  }
+}
+
+body {
+  font-family: "Cairo";
+}
